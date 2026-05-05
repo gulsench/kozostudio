@@ -1,0 +1,8 @@
+{
+  "name": "portfolio",
+  "private": true,
+  "scripts": {
+    "dev": "npx --yes serve@14 . -l 5173",
+    "build:hostinger": "node scripts/build-hostinger-bundle.cjs"
+  }
+}

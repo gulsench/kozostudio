@@ -1,0 +1,13 @@
+{
+  "number": "02",
+  "title": "The Pala Resort",
+  "description": "Luxury hospitality experience with immersive imagery, clear booking paths, and copy that sells the stay before guests pack a bag.",
+  "tag": "Hotel & resort",
+  "href": "https://thepalaresort.com",
+  "image": {
+    "src": "assets/the-pala-resort.png",
+    "alt": "The Pala Resort — hotel hero with Experience the Exuberance of Bliss headline",
+    "width": 1024,
+    "height": 521
+  }
+}

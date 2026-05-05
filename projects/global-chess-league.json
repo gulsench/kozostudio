@@ -1,0 +1,13 @@
+{
+  "number": "01",
+  "title": "Global Chess League",
+  "description": "High-energy league site with live standings, broadcast storytelling, and a bold champions narrative for a global audience.",
+  "tag": "Sports League",
+  "href": "https://globalchessleague.com/",
+  "image": {
+    "src": "assets/global-chess-league.png",
+    "alt": "Tech Mahindra Global Chess League — champions hero section",
+    "width": 1024,
+    "height": 495
+  }
+}

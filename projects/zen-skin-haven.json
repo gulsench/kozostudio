@@ -1,0 +1,13 @@
+{
+  "number": "03",
+  "title": "Zen Skin Haven",
+  "description": "Clinical derma brand with trust-first layout, service clarity, and a calm visual system that matches in-clinic care.",
+  "tag": "Derma clinic",
+  "href": "https://zenskinhaven.com",
+  "image": {
+    "src": "assets/zen-skin-haven.png",
+    "alt": "Zen Skin Haven — dermatology clinic hero with clinical expertise headline",
+    "width": 1024,
+    "height": 521
+  }
+}

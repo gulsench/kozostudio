@@ -1,0 +1,131 @@
+/* FAQ section — uses :root tokens from index.html */
+
+/* ══════════════════════════════════════════════
+   08 — FAQ (Framer FAQs / Accordion style)
+   https://framer.com/m/FAQs-2cVV.js@hGTzufjJpvmsY7HmTlKV
+══════════════════════════════════════════════════ */
+#faq {
+  padding: 96px 0;
+  background: color-mix(in srgb, var(--canvas) 84%, transparent);
+}
+.faq-shell {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 4px;
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.faq-item {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0;
+  margin: 0;
+  background: var(--surface-card);
+  overflow: hidden;
+  transition: box-shadow 0.3s ease, border-color 0.25s ease;
+}
+.faq-item.open {
+  border-color: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+.faq-q {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  width: 100%;
+  margin: 0;
+  padding: 22px 24px;
+  border: none;
+  background: transparent;
+  font-family: var(--sans);
+  font-size: clamp(14px, 0.25vw + 13px, 16px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+  text-align: left;
+  color: var(--ink);
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+.faq-q:hover {
+  color: #f4f4f5;
+  background: rgba(255, 255, 255, 0.03);
+}
+.faq-q:focus-visible {
+  outline: 2px solid var(--text-link);
+  outline-offset: 2px;
+}
+.faq-q__label {
+  flex: 1;
+  min-width: 0;
+}
+.faq-icon {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  position: relative;
+  transition: background 0.25s ease;
+}
+.faq-item.open .faq-icon {
+  background: rgba(255, 255, 255, 0.12);
+}
+.faq-icon__bar {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  background: var(--ink);
+  border-radius: 1px;
+  transition: transform 0.4s cubic-bezier(0.34, 1.25, 0.64, 1);
+}
+.faq-icon__bar:first-child {
+  width: 1px;
+  height: 12px;
+  transform: translate(-50%, -50%);
+}
+.faq-icon__bar:last-child {
+  width: 12px;
+  height: 1px;
+  transform: translate(-50%, -50%);
+}
+.faq-item.open .faq-icon__bar:first-child {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.faq-item.open .faq-icon__bar:last-child {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+.faq-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.45s cubic-bezier(0.34, 1.15, 0.64, 1);
+}
+.faq-item.open .faq-panel {
+  grid-template-rows: 1fr;
+}
+.faq-panel-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+.faq-a {
+  padding: 0 24px 22px;
+  margin: 0;
+  font-family: var(--sans);
+  font-size: clamp(13px, 0.2vw + 12px, 15px);
+  font-weight: 400;
+  color: var(--body);
+  line-height: 1.65;
+  letter-spacing: 0.01em;
+  opacity: 0.92;
+}
+
+@media (max-width: 768px) {
+  #faq {
+    padding: 64px 0;
+  }
+}
